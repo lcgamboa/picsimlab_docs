@@ -111,7 +111,7 @@ div.flushleft {text-align: left;}
 .framebox-r {text-align:right;}
 span.thank-mark{ vertical-align: super }
 span.footnote-mark sup.textsuperscript, span.footnote-mark a sup.textsuperscript{ font-size:80%; }
-div.footnotes{border-top:solid 1px black; border-bottom:solid 1px black; padding-bottom:1ex; padding-top:0.5ex; margin-right:15%; margin-top:2ex; font-style:italic; font-size:85%;}
+div.footnotes{border-top:solid 1px black; border-bottom:solid 1px black; padding-bottom:1ex; padding-top:0.5ex; margin-right:15%; margin-top:2ex; font-size:85%;}
 div.footnotes p{margin-top:0; margin-bottom:0; text-indent:0;}
 code.verb{font-family:monospace,monospace;}
 div.tabular, div.center div.tabular {text-align: center; margin-top:0.5em; margin-bottom:0.5em; }
@@ -201,7 +201,7 @@ p + figcaption, img + figcaption{margin-top: 1em;}
 .thebibliography dl { display: grid; grid-auto-columns: min-content 1fr; grid-auto-flow: column; }
 .thebibliography dt { grid-column: 1; margin-bottom: 0.5em; }
 code.minted-inline{font-family:monospace,monospace;}
-pre.fancyvrb {white-space: pre-wrap; margin:0em;font-family:monospace,monospace;}
+pre.fancyvrb {white-space: pre; margin:0em;font-family:monospace,monospace;}
 .fancyvrblineno span {font-size:0.6rem;}
 .rotatebox{display: inline-block;}
 body{ max-width:100%; }
@@ -254,11 +254,15 @@ pre#fancyvrb23{ background-color: #F0F0F0;}
 #fancyvrb24 .fancyvrblineno span {padding-right: 11.95517pt;}
 pre#fancyvrb24{ background-color: #F0F0F0;}
 #fancyvrb25 .fancyvrblineno span {padding-right: 11.95517pt;}
+pre#fancyvrb25{ background-color: #F0F0F0;}
 #fancyvrb26 .fancyvrblineno span {padding-right: 11.95517pt;}
+pre#fancyvrb26{ background-color: #F0F0F0;}
 #fancyvrb27 .fancyvrblineno span {padding-right: 11.95517pt;}
-pre#fancyvrb27{ background-color: #F0F0F0;}
 #fancyvrb28 .fancyvrblineno span {padding-right: 11.95517pt;}
-pre#fancyvrb28{ background-color: #F0F0F0;}
 #fancyvrb29 .fancyvrblineno span {padding-right: 11.95517pt;}
+pre#fancyvrb29{ background-color: #F0F0F0;}
+#fancyvrb30 .fancyvrblineno span {padding-right: 11.95517pt;}
+pre#fancyvrb30{ background-color: #F0F0F0;}
+#fancyvrb31 .fancyvrblineno span {padding-right: 11.95517pt;}
 /* end css.sty */
 

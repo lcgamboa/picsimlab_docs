@@ -196,17 +196,24 @@
 <main class='main-content'> 
 <nav class='crosslinks-top'> [<a href='Windows.html'>prev</a>] [<a href='Installfromsource.html#macOS.html'>up</a>] </nav> 
 <h4 class='subsectionHead' id='macos'><span class='titlemark'>2.3.3    </span> <a id='x9-80002.3.3'></a>macOS</h4>
-<!--  l. 81  --><p class='noindent'>Theoretically it is possible to compile PICSimLab natively on macOS. But I do not have access to any computer with macOS to
-try to compile and until today nobody has communicated that they managed to do it. (help wanted)
-                                                                                         
-                                                                                         
-                                                                                         
-                                                                                         
-                                                                                         
-                                                                                         
-                                                                                         
-                                                                                         
+<!--  l. 81  --><p class='noindent'>Thanks to <a href='https://github.com/valentingorelov' target='_blank'>@valentingorelov</a>, we now have macOS support.
+</p><!--  l. 84  --><p class='indent'>   In first time build:
 </p>
+   <pre class='fancyvrb' id='fancyvrb7'><span class='fancyvrblineno'><a id='x9-8006r1'></a></span><span class='fancyvrbline'><span class='pcrr8t-x-x-80'>git</span><span style='color:#BABABA;'><span class='pcrr8t-x-x-80'> </span></span><span class='pcrr8t-x-x-80'>clone</span><span style='color:#BABABA;'><span class='pcrr8t-x-x-80'> </span></span><span class='pcrr8t-x-x-80'>--depth</span><span style='color:#666666;'><span class='pcrr8t-x-x-80'>=</span></span><span style='color:#666666;'><span class='pcrr8t-x-x-80'>1</span></span><span style='color:#BABABA;'><span class='pcrr8t-x-x-80'> </span></span><span class='pcrr8t-x-x-80'>https://github.com/lcgamboa/picsimlab.git</span></span> 
+<span class='fancyvrblineno'><a id='x9-8008r2'></a></span><span class='fancyvrbline'><span style='color:#008000;'><span class='pcrr8t-x-x-80'>cd</span></span><span style='color:#BABABA;'><span class='pcrr8t-x-x-80'> </span></span><span class='pcrr8t-x-x-80'>picsimlab</span></span> 
+<span class='fancyvrblineno'><a id='x9-8010r3'></a></span><span class='fancyvrbline'><span class='pcrr8t-x-x-80'>bscripts/build_all_and_install_macos.sh</span></span> 
+<span class='fancyvrblineno'><a id='x9-8012r4'></a></span><span class='fancyvrbline'><span class='pcrr8t-x-x-80'>bscripts/make_macos_bundle_and_dmg.sh</span></span></pre>
+<!--  l. 92  --><p class='indent'>   To recompile use:
+</p>
+   <pre class='fancyvrb' id='fancyvrb8'><span class='fancyvrblineno'><a id='x9-8015r1'></a></span><span class='fancyvrbline'><span class='pcrr8t-x-x-80'>make</span><span style='color:#BABABA;'><span class='pcrr8t-x-x-80'> </span></span><span class='pcrr8t-x-x-80'>-j4</span></span></pre>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
    <nav class='crosslinks-bottom'>[<a href='Windows.html'>prev</a>] [<a href='Installfromsource.html#macOS.html'>up</a>] </nav> </main><div id='google_translate_element' style='position:absolute;right:0px;top:0px;width:200px;'> </div> <script src='picsimlab.js' type='text/javascript'></script> <script src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit'></script> <script data-goatcounter='https://4017.goatcounter.com/count' src='https://gc.zgo.at/count.js'></script> <div class='footer'>Copyright © 2026 lcgamboa. Built with make4ht.</div>  
  
 </body> 

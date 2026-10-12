@@ -78,9 +78,21 @@ make FILE=Makefile.cross_32 -j4
 
 \subsection{macOS}
 
-Theoretically it is possible to compile PICSimLab natively on macOS. But I do not have access to any computer
- with macOS to try to compile and until today nobody has communicated that they managed to do it. (help wanted) 
+Thanks to \href{https://github.com/valentingorelov}{@valentingorelov}, we now have macOS support.
 
+
+In first time build:
+\begin{minted}[baselinestretch=1.2,fontsize=\footnotesize,bgcolor=colorbash]{bash}
+git clone --depth=1 https://github.com/lcgamboa/picsimlab.git
+cd picsimlab
+bscripts/build_all_and_install_macos.sh
+bscripts/make_macos_bundle_and_dmg.sh
+\end{minted}
+
+To recompile use:
+\begin{minted}[baselinestretch=1.2,fontsize=\footnotesize,bgcolor=colorbash]{bash}
+make -j4
+\end{minted}
 
 % \subsection{Experimental version}
 % 
