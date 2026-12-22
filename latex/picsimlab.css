@@ -39,7 +39,6 @@
 .pcrro8t-{ font-style: oblique; font-family: 'Nimbus Mono L', monospace,monospace;}
 .pcrro8t-{ font-style: oblique; font-family: 'Nimbus Mono L', monospace,monospace;}
 .pcrro8t-{ font-style: oblique; font-family: 'Nimbus Mono L', monospace,monospace;}
-.ptmr8t-x-x-50{font-size:50%;}
 .pcrr8t-x-x-70{font-size:70%; font-family: 'Nimbus Mono L', monospace,monospace;}
 .pcrr8t-x-x-70{ font-family: 'Nimbus Mono L', monospace,monospace;}
 .pcrr8t-x-x-70{ font-family: 'Nimbus Mono L', monospace,monospace;}
@@ -203,6 +202,7 @@ p + figcaption, img + figcaption{margin-top: 1em;}
 code.minted-inline{font-family:monospace,monospace;}
 pre.fancyvrb {white-space: pre; margin:0em;font-family:monospace,monospace;}
 .fancyvrblineno span {font-size:0.6rem;}
+div.colorbox {width: fit-content; padding: 0.2em;}
 .rotatebox{display: inline-block;}
 body{ max-width:100%; }
 #fancyvrb1 .fancyvrblineno span {padding-right: 11.95517pt;}
