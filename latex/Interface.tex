@@ -355,7 +355,8 @@ List of supported commands:
   get obj              - get object value
   help                 - show this message
   info                 - show actual setup info and objs
-  loadhex file         - load hex/bin file (full path)
+  loadhex file         - load hex/bin file (full path)(may close the connenction)
+  loadworkspace "file.pzw" - load PICSimLab workspace (close the connenction)
   oscmeasures ch       - read osc channel 1 or 2 measures
   oscrdcfg             - read osc configuration
   oscwrcfg idx "cfg"   - write osc configuration
@@ -368,6 +369,7 @@ List of supported commands:
   sim [start/stop]     - show status or start/stop sim
   spadd "pname" x y    - adds the named spare part
   spdel pid/all        - delete one spare part or all
+  spcfgfmt pid         - get spare part configuration format
   sprdcfg pid          - read spare part configuration
   spwrcfg pid "cfg"    - write spare part configuration
   splist               - list supported spare parts
